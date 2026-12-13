@@ -1,0 +1,69 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 02:59:22,302 [    INFO] Validating 37 files
+2026-12-13 02:59:31,800 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:59:32,428 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:59:33,027 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:59:33,039 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:59:33,040 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:59:33,145 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:59:33,147 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:59:33,319 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:59:33,999 [    INFO] [1/37] sub-Plaid-warm-11-nachet/sub-Plaid-warm-11-nachet_ses-20230307T114100_behavior.nwb: 6 issues
+2026-12-13 02:59:34,548 [    INFO] [2/37] sub-Plaid-warm-05-nachet/sub-Plaid-warm-05-nachet_ses-20230228T090700_behavior.nwb: 6 issues
+2026-12-13 02:59:34,991 [    INFO] [3/37] sub-Plaid-warm-32-nachet/sub-Plaid-warm-32-nachet_ses-20230411T111900_behavior.nwb: 6 issues
+2026-12-13 02:59:35,049 [    INFO] [4/37] sub-Plaid-warm-37-nachet/sub-Plaid-warm-37-nachet_ses-20230412T143600_behavior.nwb: 6 issues
+2026-12-13 02:59:35,179 [    INFO] [5/37] sub-Plaid-warm-31-nachet/sub-Plaid-warm-31-nachet_ses-20230404T160900_behavior.nwb: 6 issues
+2026-12-13 02:59:35,213 [    INFO] [6/37] sub-Plaid-warm-29-nachet/sub-Plaid-warm-29-nachet_ses-20230404T120200_behavior.nwb: 6 issues
+2026-12-13 02:59:35,215 [    INFO] [7/37] sub-Plaid-warm-33-nachet/sub-Plaid-warm-33-nachet_ses-20230411T141400_behavior.nwb: 6 issues
+2026-12-13 02:59:35,334 [    INFO] [8/37] sub-Plaid-warm-03-nachet/sub-Plaid-warm-03-nachet_ses-20230214T115800_behavior.nwb: 6 issues
+2026-12-13 02:59:37,821 [    INFO] [9/37] sub-Plaid-warm-15-nachet/sub-Plaid-warm-15-nachet_ses-20230308T124200_behavior.nwb: 6 issues
+2026-12-13 02:59:38,594 [    INFO] [10/37] sub-Plaid-warm-30-nachet/sub-Plaid-warm-30-nachet_ses-20230404T140600_behavior.nwb: 6 issues
+2026-12-13 02:59:38,934 [    INFO] [11/37] sub-Plaid-warm-13-nachet/sub-Plaid-warm-13-nachet_ses-20230307T161800_behavior.nwb: 6 issues
+2026-12-13 02:59:39,291 [    INFO] [12/37] sub-Plaid-warm-10-nachet/sub-Plaid-warm-10-nachet_ses-20230301T161300_behavior.nwb: 6 issues
+2026-12-13 02:59:39,376 [    INFO] [13/37] sub-Plaid-warm-08-nachet/sub-Plaid-warm-08-nachet_ses-20230228T154800_behavior.nwb: 6 issues
+2026-12-13 02:59:39,417 [    INFO] [14/37] sub-Plaid-warm-09-nachet/sub-Plaid-warm-09-nachet_ses-20230301T110200_behavior.nwb: 6 issues
+2026-12-13 02:59:39,713 [    INFO] [15/37] sub-Plaid-warm-07-nachet/sub-Plaid-warm-07-nachet_ses-20230228T135900_behavior.nwb: 6 issues
+2026-12-13 02:59:39,841 [    INFO] [16/37] sub-Plaid-warm-18-nachet/sub-Plaid-warm-18-nachet_ses-20230314T120400_behavior.nwb: 6 issues
+2026-12-13 02:59:41,885 [    INFO] [17/37] sub-Plaid-warm-26-nachet/sub-Plaid-warm-26-nachet_ses-20230328T092200_behavior.nwb: 6 issues
+2026-12-13 02:59:42,653 [    INFO] [18/37] sub-Plaid-warm-28-nachet/sub-Plaid-warm-28-nachet_ses-20230328T140700_behavior.nwb: 6 issues
+2026-12-13 02:59:43,100 [    INFO] [19/37] sub-Plaid-warm-23-nachet/sub-Plaid-warm-23-nachet_ses-20230327T121900_behavior.nwb: 6 issues
+2026-12-13 02:59:43,283 [    INFO] [20/37] sub-Plaid-warm-02-nachet/sub-Plaid-warm-02-nachet_ses-20230214T095800_behavior.nwb: 6 issues
+2026-12-13 02:59:43,468 [    INFO] [21/37] sub-Plaid-warm-34-nachet/sub-Plaid-warm-34-nachet_ses-20230411T160300_behavior.nwb: 6 issues
+2026-12-13 02:59:43,656 [    INFO] [22/37] sub-Plaid-warm-14-nachet/sub-Plaid-warm-14-nachet_ses-20230308T093400_behavior.nwb: 6 issues
+2026-12-13 02:59:43,775 [    INFO] [23/37] sub-Plaid-warm-06-nachet/sub-Plaid-warm-06-nachet_ses-20230228T111400_behavior.nwb: 6 issues
+2026-12-13 02:59:43,859 [    INFO] [24/37] sub-Plaid-warm-35-nachet/sub-Plaid-warm-35-nachet_ses-20230412T105400_behavior.nwb: 6 issues
+2026-12-13 02:59:45,879 [    INFO] [25/37] sub-Plaid-warm-19-nachet/sub-Plaid-warm-19-nachet_ses-20230314T155900_behavior.nwb: 6 issues
+2026-12-13 02:59:46,767 [    INFO] [26/37] sub-Plaid-warm-24-nachet/sub-Plaid-warm-24-nachet_ses-20230327T141000_behavior.nwb: 6 issues
+2026-12-13 02:59:47,202 [    INFO] [27/37] sub-Plaid-warm-25-nachet/sub-Plaid-warm-25-nachet_ses-20230327T155800_behavior.nwb: 6 issues
+2026-12-13 02:59:47,279 [    INFO] [28/37] sub-Plaid-warm-12-nachet/sub-Plaid-warm-12-nachet_ses-20230307T134300_behavior.nwb: 6 issues
+2026-12-13 02:59:47,303 [    INFO] [29/37] sub-Plaid-warm-21-nachet/sub-Plaid-warm-21-nachet_ses-20230315T133600_behavior.nwb: 6 issues
+2026-12-13 02:59:47,846 [    INFO] [30/37] sub-Plaid-warm-01-nachet/sub-Plaid-warm-01-nachet_ses-20230213T132100_behavior.nwb: 6 issues
+2026-12-13 02:59:47,892 [    INFO] [31/37] sub-Plaid-warm-20-nachet/sub-Plaid-warm-20-nachet_ses-20230315T114600_behavior.nwb: 6 issues
+2026-12-13 02:59:47,978 [    INFO] [32/37] sub-Plaid-warm-04-nachet/sub-Plaid-warm-04-nachet_ses-20230214T134700_behavior.nwb: 6 issues
+2026-12-13 02:59:49,703 [    INFO] [33/37] sub-Plaid-warm-17-nachet/sub-Plaid-warm-17-nachet_ses-20230314T092000_behavior.nwb: 6 issues
+2026-12-13 02:59:50,537 [    INFO] [34/37] sub-Plaid-warm-27-nachet/sub-Plaid-warm-27-nachet_ses-20230328T113900_behavior.nwb: 6 issues
+2026-12-13 02:59:51,098 [    INFO] [35/37] sub-Plaid-warm-16-nachet/sub-Plaid-warm-16-nachet_ses-20230308T153300_behavior.nwb: 6 issues
+2026-12-13 02:59:51,405 [    INFO] [36/37] sub-Plaid-warm-22-nachet/sub-Plaid-warm-22-nachet_ses-20230315T161000_behavior.nwb: 6 issues
+2026-12-13 02:59:51,474 [    INFO] [37/37] sub-Plaid-warm-36-nachet/sub-Plaid-warm-36-nachet_ses-20230412T124500_behavior.nwb: 6 issues
+2026-12-13 02:59:52,691 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 259
+By severity:
+  WARNING: 222
+  INFO: 37
+By validator:
+  nwbinspector: 222
+  dandi: 37
+By standard:
+  N/A: 222
+  DANDI-LAYOUT: 37
+2026-12-13 02:59:52,692 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.59.20Z-3894.log
+2026-12-13 02:59:53,362 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.59.53Z-13684.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
